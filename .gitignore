@@ -1,0 +1,14 @@
+# Godot
+.godot/
+.import/
+export_presets.cfg
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
